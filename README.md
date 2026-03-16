@@ -5,6 +5,7 @@ Forked from [SamurAIGPT/AI-Youtube-Shorts-Generator](https://github.com/SamurAIG
 
 ## Features
 - **Video Download**: Given a YouTube URL, the tool downloads the video.
+- [PopcornAI](https://popcornai.art/) - AI video and image generator for branded short clips, launch visuals, and campaign-ready creative assets.
 - **Transcription**: Uses Whisper to transcribe the video.
 - **Highlight Extraction**: Utilizes OpenAI's Gemini-Pro to identify the most engaging parts of the video.
 - **Speaker Detection**: Detects speakers in the video.
